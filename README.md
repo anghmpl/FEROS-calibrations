@@ -25,5 +25,6 @@
  
  <img width="4625" height="6869" alt="wave_comparison_2026-10-28_a" src="https://github.com/user-attachments/assets/9f814049-f120-4c85-b7ad-864d129327e7" />
 
-
++ **$${\color{red}30.11.2026:}$$**
+   * The columns are now sorted, so that the bluest lines are on the left side, and the reddest line is shown in the most right panels
 
