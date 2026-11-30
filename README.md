@@ -28,3 +28,5 @@
 + **$${\color{red}30.11.2026:}$$**
    * The columns are now sorted, so that the bluest lines are on the left side, and the reddest line is shown in the rightmost panels.
 
+<img width="1220" height="1824" alt="image" src="https://github.com/user-attachments/assets/b65641cf-3351-42ea-a47d-9e1480ad9da0" />
+
