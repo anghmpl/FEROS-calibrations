@@ -1,6 +1,6 @@
 ###  Checks both flat-field and wavelength calibrations
 #### - All output files (pdf's) have the date as an identifier; if you have multiple plots for one day, just add a counter. I am working on that, but for now, it would overwrite the pdf file
-#### - The first part of the script would look through a list of files and select either flat-field, biases, or any type of calibrations and write them in a file
+#### - The first part of the script would look through a list of files and select either flat-field, biases, or any type of calibration and write them in a file
 #### - For flat-field calibrations, a list with 12 flat-field images is plotted, with a line across specific coordinates ( y_coo= 2043, xstart=905) to check if the flat-field flux is OK, it indicates the exposure times and the file name
 #### - For wavelength calibrations:
   *  4 files are plotted,  using 3 different lines for comparison: one in the blue range, one central and one from the red end. A line is put over both object fibre (left) and sky fibre (right), and the counts for all 4 data sets are plotted
@@ -26,5 +26,5 @@
  <img width="4625" height="6869" alt="wave_comparison_2026-10-28_a" src="https://github.com/user-attachments/assets/9f814049-f120-4c85-b7ad-864d129327e7" />
 
 + **$${\color{red}30.11.2026:}$$**
-   * The columns are now sorted, so that the bluest lines are on the left side, and the reddest line is shown in the most right panels
+   * The columns are now sorted, so that the bluest lines are on the left side, and the reddest line is shown in the rightmost panels.
 
